@@ -33,7 +33,7 @@ I'm **Alam Zaib**, a Software Engineer and Full Stack Developer focused on build
 
 My core expertise revolves around **Python, Django, FastAPI, Laravel, REST APIs, MySQL, PostgreSQL, Vue.js, React, and modern web technologies**.
 
-I enjoy turning complex business requirements into clean, maintainable, and production-ready applications — from backend architecture and APIs to complete web platforms, dashboards, CRM systems, ERP solutions, and SaaS products.
+I enjoy turning complex business requirements into clean, maintainable, and production-ready applications from backend architecture and APIs to complete web platforms, dashboards, CRM systems, ERP solutions, and SaaS products.
 
 ### What I Do
 
