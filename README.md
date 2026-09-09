@@ -51,6 +51,57 @@ I enjoy turning complex business requirements into clean, maintainable, and prod
 
 ---
 
+
+---
+
+## 🎯 Professional Focus
+
+My primary career direction is **Software Engineering**, with a strong focus on **Python/Django backend engineering, scalable web applications, REST APIs, and business software solutions.**
+
+```text
+                         SOFTWARE ENGINEERING
+                                  │
+                 ┌────────────────┴────────────────┐
+                 ▼                                 ▼
+        PYTHON / BACKEND                    WEB ENGINEERING
+                 │                                 │
+        ┌────────┴────────┐                 ┌──────┴──────┐
+        ▼                 ▼                 ▼             ▼
+     DJANGO            FASTAPI          REST APIs      FRONTEND
+        │                 │                                │
+        └────────┬────────┘                         React / Vue
+                 ▼
+        BACKEND ENGINEERING
+                 │
+       ┌─────────┼─────────┐
+       ▼         ▼         ▼
+   DATABASE     ORM     SECURITY
+       │         │         │
+ MySQL/PostgreSQL Django ORM Authentication
+ SQLite          │         Authorization
+ Redis            │
+                  ▼
+            API ENGINEERING
+                  │
+          RESTful APIs / JWT
+                  │
+                  ▼
+          SCALABLE APPLICATIONS
+                  │
+       ┌──────────┼──────────┐
+       ▼          ▼          ▼
+      CRM        ERP        SaaS
+       │          │          │
+       └──────────┼──────────┘
+                  ▼
+        BUSINESS SOFTWARE SOLUTIONS
+
+
+---
+
+
+---
+
 ## 🧠 Core Expertise
 
 <table>
