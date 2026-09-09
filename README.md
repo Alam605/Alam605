@@ -171,31 +171,113 @@ I enjoy turning complex business requirements into clean, maintainable, and prod
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
-### 🏢 Custom CRM / Business Management Platform
+I build production-ready software solutions focused on scalability, automation, performance, and real-world business requirements.
 
-A scalable business platform designed to streamline customer management, workflows, operations, and reporting.
+### 🏢 01 — Custom CRM & Business Management System
 
-**Tech:** `Python` `Django` `REST API` `MySQL` `JavaScript`
+A complete CRM and business management platform designed to manage leads, customers, workflows, reporting, user roles, and business operations from a centralized system.
+
+**Key Features**
+- Lead & customer management
+- Role-based access control
+- Workflow automation
+- Reporting dashboard
+- Admin control panel
+- REST API integration
+
+**Tech Stack:** `Laravel` `Vue.js` `MySQL` `REST APIs`
 
 ---
 
-### 🚀 SaaS Application
+### ☁️ 02 — SaaS Admin Dashboard
 
-A scalable SaaS platform with authentication, user management, API integrations, dashboards, and business automation.
+A scalable multi-tenant SaaS administration platform with analytics, user management, subscriptions, reporting, and secure backend APIs.
 
-**Tech:** `Python` `FastAPI` `PostgreSQL` `Redis` `Docker`
+**Key Features**
+- Multi-tenant architecture
+- User & role management
+- Subscription management
+- Analytics & reporting
+- Interactive charts
+- Secure API architecture
+
+**Tech Stack:** `Python` `Django` `PostgreSQL` `Chart.js`
 
 ---
 
-### 📊 Business Analytics Dashboard
+### 📊 03 — Business Intelligence Dashboard
 
-A responsive dashboard focused on data visualization, reporting, role-based access, and business insights.
+A data-driven business intelligence platform that aggregates information from multiple sources and converts it into actionable insights through real-time KPIs and visual reporting.
 
-**Tech:** `Django` `REST API` `Vue.js` `MySQL`
+**Key Features**
+- Real-time KPI tracking
+- Data aggregation
+- Interactive reports
+- Data visualization
+- Export functionality
+- Automated data processing
 
-> 🔗 More projects are available in my GitHub repositories.
+**Tech Stack:** `Python` `Laravel` `Chart.js` `Data Automation`
+
+---
+
+### ⚡ 04 — REST API Backend System
+
+A high-performance backend API system designed for secure, scalable, and reliable application communication.
+
+**Key Features**
+- JWT authentication
+- RESTful API architecture
+- Database optimization
+- Redis caching
+- Rate limiting
+- Docker deployment
+
+**Tech Stack:** `Django REST Framework` `FastAPI` `Redis` `Docker`
+
+---
+
+### 🏭 05 — ERP Workflow Automation
+
+A business ERP platform focused on automating internal operations, inventory workflows, permissions, reporting, and productivity management.
+
+**Key Features**
+- Inventory management
+- Workflow automation
+- User permissions
+- Reporting modules
+- Productivity dashboards
+- Business process optimization
+
+**Tech Stack:** `Laravel` `PHP` `MySQL` `Automation`
+
+---
+
+### 🤖 06 — AI & Model Evaluation
+
+Contributed to AI model evaluation and training workflows focused on improving model accuracy, reliability, response quality, and safety.
+
+**Key Areas**
+- Human response evaluation
+- Response quality assessment
+- Action labeling
+- Prompt analysis
+- AI safety testing
+- Data annotation
+- Model behavior evaluation
+- Improving AI response accuracy & reliability
+
+**Focus:** `AI Evaluation` `Human Evaluation` `Prompt Analysis` `Safety Testing` `Data Annotation`
+
+---
+
+### 🔗 Explore More Projects
+
+Check out my complete portfolio for more details about my projects, experience, and technical work.
+
+🌐 **[View My Portfolio](https://alamzaib.dev.netvixa.online/)**
 
 ---
 
