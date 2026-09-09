@@ -219,24 +219,6 @@ A responsive dashboard focused on data visualization, reporting, role-based acce
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Alam605&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Trophies" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Alam605&theme=github-compact&hide_border=true" alt="GitHub Activity Graph" />
-
-</div>
-
 ---
 
 ## 🧩 Currently Focused On
