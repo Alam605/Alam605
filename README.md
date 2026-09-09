@@ -1,51 +1,306 @@
-<h1 align="center">Hi 👋, I'm Alam Zaib</h1>
+<div align="center">
 
-<p align="center">
-Full Stack Developer | Backend Engineer | Python, Django, FastAPI, Laravel & React | Custom Web Applications, CRM Systems, ERP Platforms & REST APIs 
+# 👋 Hi, I'm **Alam Zaib**
+
+### Full Stack Developer • Backend Engineer • Software Engineer
+
+**Building scalable web applications, powerful backend systems, SaaS platforms, CRM/ERP solutions & reliable APIs.**
+
+<p>
+  <a href="https://www.linkedin.com/in/alam-zaib-2205721a9/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Alam605">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/alam.zaib0311">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:azaib3196@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
-<hr>
+<img src="https://komarev.com/ghpvc/?username=Alam605&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 
-
-# 💫About Me:
-Hey! I'm Alam Zaib.
-Experienced Software Engineer with strong expertise in Python, Django, Laravel, Advanced Python, MySQL, REST APIs, Bootstrap 5, Tailwind CSS, and modern web development technologies. Skilled in building scalable web applications, backend systems, and secure API integrations with a focus on performance, clean architecture, and user experience.
-
-Worked with remote teams and international clients on full-stack and backend development projects, delivering efficient and high-quality software solutions. Also contributed to AI model evaluation and training workflows, including human evaluations, response quality assessment, action labeling, prompt analysis, and AI safety testing to improve model accuracy, reliability, and performance.
-
-Passionate about solving real-world problems through technology and continuously learning new tools and frameworks to build innovative digital solutions.
-
-Open to remote opportunities, freelance collaborations, and software development projects.
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/share/1BpEofjZQX/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/alam.zaib0311) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alam-zaib-2205721a9/) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:azaib3196@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Proto.io](https://img.shields.io/badge/Proto.io-161637?style=for-the-badge&logo=proto.io&logoColor=00e5ff) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Alam605&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Alam605&theme=radical&hide_border=false)<br/>
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Alam605&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Alam605&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-## 📫 Connect With Me
-
-- LinkedIn: [https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/alam-zaib-2205721a9/)
-- 📱 Phone: +92 333 1432019
-- 💬 WhatsApp: +92 333 1432019
+</div>
 
 ---
 
-💡Building scalable applications, engineering reliable systems, and delivering technology solutions that create real business impact.
+## 🚀 About Me
 
+I'm **Alam Zaib**, a Software Engineer and Full Stack Developer focused on building **scalable, secure, and business-oriented software solutions**.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+My core expertise revolves around **Python, Django, FastAPI, Laravel, REST APIs, MySQL, PostgreSQL, Vue.js, React, and modern web technologies**.
+
+I enjoy turning complex business requirements into clean, maintainable, and production-ready applications — from backend architecture and APIs to complete web platforms, dashboards, CRM systems, ERP solutions, and SaaS products.
+
+### What I Do
+
+* 🏗️ Build scalable **web applications & SaaS platforms**
+* ⚙️ Design robust **backend architectures & REST APIs**
+* 💼 Develop custom **CRM & ERP systems**
+* 🔐 Implement secure authentication & API integrations
+* 🗄️ Design and optimize relational databases
+* 🚀 Improve application performance and scalability
+* 🤖 Work with **AI evaluation, response quality assessment & safety testing**
+* 🔄 Build automation workflows and business tools
+* 🌍 Collaborate with remote teams and international clients
+
+> **My goal:** Build software that is not only technically strong, but also solves real business problems.
+
+---
+
+## 🧠 Core Expertise
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Backend Development
+
+* Python
+* Django
+* Django REST Framework
+* FastAPI
+* Laravel
+* RESTful APIs
+* JWT Authentication
+* Backend Architecture
+* API Integrations
+
+</td>
+
+<td width="50%" valign="top">
+
+### Frontend Development
+
+* HTML5
+* CSS3
+* JavaScript
+* Vue.js
+* React
+* Bootstrap
+* Tailwind CSS
+* Responsive UI
+* Dashboard Development
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Databases
+
+* MySQL
+* PostgreSQL
+* SQLite
+* Redis
+* Database Design
+* Query Optimization
+* Data Modeling
+
+</td>
+
+<td width="50%" valign="top">
+
+### DevOps & Tools
+
+* Git
+* GitHub
+* GitLab
+* Docker
+* GitHub Actions
+* GitLab CI/CD
+* AWS
+* DigitalOcean
+* Cloudflare
+* Postman
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Technology Stack
+
+### 👨‍💻 Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,php,js,html,css" />
+</p>
+
+### ⚡ Frameworks & Libraries
+
+<p>
+<img src="https://skillicons.dev/icons?i=django,fastapi,laravel,react,vue,bootstrap,tailwind" />
+</p>
+
+### 🗄️ Databases & Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,docker,aws,digitalocean,cloudflare" />
+</p>
+
+### 🔧 Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,jira,notion" />
+</p>
+
+---
+
+## 💼 What I Build
+
+<div align="center">
+
+| Solution                  | Description                                             |
+| ------------------------- | ------------------------------------------------------- |
+| 🏢 **Custom CRM Systems** | Business management, customer relationships & workflows |
+| 📊 **ERP Platforms**      | Business operations, resources & internal management    |
+| 🚀 **SaaS Applications**  | Scalable multi-user cloud-based platforms               |
+| 🌐 **Web Applications**   | Modern, responsive & production-ready applications      |
+| ⚙️ **REST APIs**          | Secure, scalable & well-structured APIs                 |
+| 🤖 **Automation Tools**   | Workflow automation & productivity systems              |
+| 📈 **Dashboards**         | Data-driven admin & analytics dashboards                |
+| 🔐 **Backend Systems**    | Secure and high-performance backend architectures       |
+
+</div>
+
+---
+
+## 📌 Featured Projects
+
+### 🏢 Custom CRM / Business Management Platform
+
+A scalable business platform designed to streamline customer management, workflows, operations, and reporting.
+
+**Tech:** `Python` `Django` `REST API` `MySQL` `JavaScript`
+
+---
+
+### 🚀 SaaS Application
+
+A scalable SaaS platform with authentication, user management, API integrations, dashboards, and business automation.
+
+**Tech:** `Python` `FastAPI` `PostgreSQL` `Redis` `Docker`
+
+---
+
+### 📊 Business Analytics Dashboard
+
+A responsive dashboard focused on data visualization, reporting, role-based access, and business insights.
+
+**Tech:** `Django` `REST API` `Vue.js` `MySQL`
+
+> 🔗 More projects are available in my GitHub repositories.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Alam605&show_icons=true&theme=transparent&hide_border=true&count_private=true" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alam605&layout=compact&theme=transparent&hide_border=true" height="170"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=Alam605&theme=transparent&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Alam605&theme=flat&no-frame=true&no-bg=true&margin-w=6&row=1" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Alam605&theme=github-compact&hide_border=true" />
+
+</div>
+
+---
+
+## 🧩 Currently Focused On
+
+```text
+🔹 Scalable Backend Architecture
+🔹 Django & FastAPI Development
+🔹 REST API Engineering
+🔹 SaaS & Business Applications
+🔹 CRM / ERP Platforms
+🔹 Database Optimization
+🔹 Automation & AI Workflows
+🔹 Clean Architecture & Production Systems
+```
+
+---
+
+## 🤖 AI & Model Evaluation
+
+Alongside software engineering, I've contributed to **AI evaluation and training workflows**, including:
+
+* Human response evaluation
+* Response quality assessment
+* Action labeling
+* Prompt analysis
+* Safety testing
+* Model behavior evaluation
+* Quality and reliability assessment
+
+My focus is on helping improve **accuracy, consistency, reliability, and safety** in AI systems.
+
+---
+
+## 📫 Let's Connect
+
+I'm open to:
+
+* 💼 Remote opportunities
+* 🤝 Freelance collaborations
+* 🚀 Software development projects
+* 🏢 Business automation solutions
+* 🌐 SaaS & web application development
+* 🔧 Backend/API engineering
+
+<div align="center">
+
+### **Let's build something great together. 🚀**
+
+<a href="mailto:azaib3196@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/alam-zaib-2205721a9/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 *Building scalable applications, engineering reliable systems, and delivering technology that creates real business impact.*
+
+**© Alam Zaib**
+
+</div>
