@@ -52,8 +52,6 @@ I enjoy turning complex business requirements into clean, maintainable, and prod
 ---
 
 
----
-
 ## 🎯 Professional Focus
 
 My primary career direction is **Software Engineering**, with a strong focus on **Python/Django backend engineering, scalable web applications, REST APIs, and business software solutions.**
@@ -99,8 +97,6 @@ My primary career direction is **Software Engineering**, with a strong focus on 
 
 ---
 
-
----
 
 ## 🧠 Core Expertise
 
